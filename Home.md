@@ -1,3 +1,3 @@
 Welcome to the 65Roses wiki!
 
-COMING SOON
+[65Roses Wiki (temp)](https://github.com/neuromaster/65Roses/blob/master/README.md)
