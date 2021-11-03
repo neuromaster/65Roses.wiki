@@ -1,18 +1,17 @@
-65Roses Crypto Wallet - Cure Cystic Fibrosis CCF
+65Roses Crypto Wallet - Cure Cystic Fibrosis Ticker:65ROSES
 
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#
 
-65ROSES 65ROSES (CCF) #NEUROMASTER
+# $65ROSES #65ROSES (65Roses)
 
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#
 
-Donate Trade Mine Exchange
+Donate Trade Mine Swap Exchange - CURE Cystic Fibrosis
 
-CURE Cystic Fibrosis
 
-EASE Pain and Suffering
+Fund -> Tokenised Assets
 
-Fund -> Under Privliged Families involved with CF Patients
+
 
 Linux Wallet https://github.com/neuromaster/65Roses/blob/master/65roses-qt-linux.tar.gz
 
